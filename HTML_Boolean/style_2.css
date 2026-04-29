@@ -1,0 +1,42 @@
+* {
+margin: 0;
+padding: 0; 
+box-sizing: border-box;
+
+}
+
+.container {
+    width: 500px;
+    height: 300px;
+background-color: lightblue;
+    display: flex;
+    /*flex-direction: column;*/
+      flex-direction: row;
+      align-items: center;
+      text-align: center;
+
+
+
+}
+
+.item {
+    flex-basis: 50px;
+    font-size: 20px;
+    border: 1px solid white;
+    color:white;
+    font-weight: bold;  
+}
+
+.brown {
+    background-color: brown;
+}
+
+.green {
+    background-color: green;
+}   
+.red {
+    background-color: red;
+}   
+.blue {
+    background-color: blue;
+}   

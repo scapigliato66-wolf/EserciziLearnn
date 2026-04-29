@@ -1,0 +1,59 @@
+* {
+margin: 0;
+padding: 0; 
+box-sizing: border-box;
+
+}
+.container {
+    width: 500px;
+    height: 1000px;
+    border: 1px solid black;  
+   /*position: relative;*/ 
+   
+}
+
+
+.square {
+    width: 100px;
+    height: 100px;
+   
+}
+
+/*
+.pink {
+    background-color: pink;
+}
+
+.blue {
+    background-color: blue;
+    position: sticky;
+    top: 0;
+
+   
+}
+.green {
+    background-color: green;
+}   
+
+*/
+
+
+.pink {
+    background-color: pink;
+    position: relative;
+    z-index: 2;
+}
+
+.blue {
+    background-color: blue;
+    position: absolute;
+    top: 50px;
+    left: 50px;
+    z-index: 3;
+
+   
+}
+.green {
+    background-color: green;
+}   
+

@@ -1,0 +1,56 @@
+<html>
+<head>
+<title> Guess the number ! </title>
+
+</head>
+<body>
+    <div>
+
+        <h1>
+            Guess the number !
+            
+        </h1>
+        <p>
+            I'm guessing a number between 1 to 100. Can you guess it ?
+        </p>
+        <p>
+            Your guess: <input id="guess" type="number" min="1" max="100"/>
+        </p>
+
+        <p id="result">
+        </p>
+        
+        <button id="submit"> Guess ! </button>
+    
+    </div>
+<script type="text/javascript"> 
+const myNumber = Math.floor(Math.random() * 100 ) + 1 
+
+document.getElementById("submit").onclick = function()
+{ 
+    const guessedNumber = document.getElementById("guess").value
+    const guessAsNumber = parseInt(guessedNumber)
+
+    let result;
+
+if (guessAsNumber === myNumber)
+{
+    result ="You guessed it!"
+} else if (guessAsNumber < myNumber) {
+result = "Your guessed number is too low!"
+
+} else {
+result = "Your guessed number is too high!"
+
+}
+
+document.getElementById("result").innerText = result
+
+    
+}
+
+</script>
+</body>
+
+
+</html>
